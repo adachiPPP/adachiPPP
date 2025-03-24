@@ -1,0 +1,3 @@
+- 👋 Hi, I’m @Deniapple
+- 👀 I’m interested in coding and games!
+- 🌱 I’m currently learning Python
