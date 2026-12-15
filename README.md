@@ -1,15 +1,15 @@
-:3 hi im adachi i **own** foss
+- :3 hi im adachi i **own** foss
 
->///< meow
+- >///< meow
 
-:3c codes in some languages hmm
+- :3c codes in some languages hmm
 
-rust
+- rust
 
-go
+- go
 
-c and c pwus pwus
+- c and c pwus pwus
 
-hmmmmmmm and more
+- hmmmmmmm and more
 
-:P bai bai
+- :P bai bai
