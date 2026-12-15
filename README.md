@@ -1,3 +1,8 @@
-- 👋 Hi, I’m @Deniapple
-- 👀 I’m interested in coding and games!
-- 🌱 I’m currently learning Python
+hi im adachi i **own** foss
+meow
+codes in some languages hmm
+rust
+go
+c and c pwus pwus
+hmmmmmmm and more
+bai bai
