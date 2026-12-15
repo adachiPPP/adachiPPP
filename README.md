@@ -1,6 +1,6 @@
 - :3 hi im adachi i **own** foss
 
-- >///< meow
+- ;3 meow
 
 - :3c codes in some languages hmm
 
